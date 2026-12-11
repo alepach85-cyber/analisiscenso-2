@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explorador interactivo del Censo 2022: población, hogares, educación y Catamarca. Trabajo práctico de IA Generativa para Todos.">
+  <meta name="theme-color" content="#112f34">
+  <title>Habitar | Argentina en datos · Censo 2022</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="datos.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="masthead"><div class="wrap head-inner">
+    <a class="brand" href="#panorama" aria-label="Habitar, inicio"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27V14L16 3l14 11v13H20V17h-8v10Z" fill="currentColor"/></svg><span>habitar<span class="brand-dot">.</span></span></a>
+    <span class="head-caption">ARGENTINA EN DATOS</span><span class="edition">CENSO <b>2022</b></span>
+  </div></header>
+  <div class="wrap"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy">
+    <p class="eyebrow">UN PAÍS, MUCHAS REALIDADES</p>
+    <h1 id="hero-title">Los datos cuentan<br>cómo <em>habitamos.</em></h1>
+    <p>Explorá la población, los hogares y las oportunidades de Argentina. Una mirada nacional, con foco en Catamarca.</p>
+    <div class="hero-tags"><span>24 jurisdicciones</span><span>13 conjuntos de datos</span><span>1869–2022</span></div>
+  </div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 460 280"><defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".08"/></pattern></defs><rect width="460" height="280" fill="url(#grid)"/><circle cx="342" cy="72" r="40" fill="#e8b579"/><path d="m0 244 108-137 59 76 67-115 163 176Z" fill="#3a7374"/><path d="m116 280 130-145 70 76 62-93 82 121v41Z" fill="#65aaa2"/><path d="m0 280 82-72 62 51 58-25 95 46Z" fill="#91c9bc"/><path d="M22 207h63v-34h63v-25h63v-39h63V83h63V39h68" stroke="#f8e3bf" stroke-width="3" fill="none"/><g fill="#f8e3bf"><circle cx="85" cy="173" r="5"/><circle cx="148" cy="148" r="5"/><circle cx="211" cy="109" r="5"/><circle cx="274" cy="83" r="5"/><circle cx="337" cy="39" r="5"/></g></svg><span>Territorio · Personas · Hogares</span></div></section>
+  <nav class="tabs" aria-label="Secciones del tablero">
+    <a href="#panorama" data-tab="panorama">Panorama</a><a href="#provincias" data-tab="provincias">Provincias</a><a href="#hogares" data-tab="hogares">Hogares</a><a href="#poblacion" data-tab="poblacion">Población</a><a href="#educacion" data-tab="educacion">Educación</a><a href="#catamarca" data-tab="catamarca">Catamarca</a><a href="#datos" data-tab="datos">Datos y fuentes</a>
+  </nav>
+  <main id="contenido" tabindex="-1"><div id="view"></div></main>
+  <footer><div><b>habitar.</b><p>Trabajo práctico N.º 2 · IA Generativa para Todos<br>Nodo Tecnológico de Catamarca · Diciembre de 2026</p></div><div><p>Datos: planilla del curso basada en INDEC.<br>Valores reproducidos del archivo, con controles de consistencia.</p><a href="#datos">Consultar fuentes y metodología</a></div></footer></div>
+  <noscript><p class="noscript">Activá JavaScript para ver los tableros. También podés consultar <a href="datos.json">los datos completos en JSON</a>.</p></noscript>
+</body>
+</html>
