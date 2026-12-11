@@ -2,6 +2,12 @@
 
 Trabajo práctico N.º 2 de **IA Generativa para Todos**, Nodo Tecnológico de Catamarca. Explorador del Censo 2022 basado en las 13 hojas temáticas de la planilla del curso.
 
+## Sitio publicado
+
+[Ver los tableros en Vercel](https://analisiscenso-2-publicar.vercel.app/)
+
+Publicado y verificado en producción. La publicación se realizó mediante carga directa del archivo HTML completo. Los cambios en GitHub no se despliegan automáticamente: para preparar una nueva carga, ejecutar `node preparar-vercel.cjs` y subir el archivo generado al proyecto existente en Vercel.
+
 ## Abrir la web
 
 Abrí `index.html` en un navegador. Los datos se cargan desde `datos.js`, sin solicitudes a servicios externos, por lo que también funciona al abrir la carpeta directamente.
@@ -51,7 +57,9 @@ HTML, CSS, JavaScript y gráficos SVG propios. Sin framework, bibliotecas remota
 
 Se verificaron las siete secciones mediante ejecución de JavaScript en un entorno de prueba, los cambios de ámbito, los 24 filtros provinciales, las 13 tablas, búsquedas con y sin acentos, los valores de correlación y la conciliación de totales. Los datos exportados se compararon con las celdas del Excel original.
 
-La vista previa HTTP local no respondió desde el entorno de verificación y el navegador integrado rechazó la apertura de archivos locales. Por ello, la revisión visual y la prueba integral en un navegador siguen pendientes, y el despliegue en Vercel. El repositorio público de esta copia es https://github.com/alepach85-cyber/analisiscenso-2.
+Se verificó la web pública sin iniciar sesión en Vercel. Las siete secciones cargan sin errores de JavaScript. Se probaron el cambio Argentina/Catamarca, la inclusión de CABA, la búsqueda por provincia y el JSON descargable (13 hojas y 185 filas). Se revisaron los gráficos en escritorio y el diseño a 390 px de ancho, sin desbordamiento horizontal de la página.
+
+Repositorio público: https://github.com/alepach85-cyber/analisiscenso-2.
 
 ## Entrega del curso
 
